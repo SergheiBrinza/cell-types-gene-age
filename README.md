@@ -24,7 +24,7 @@ The analysis code and Supplementary Tables S1–S9 are deposited with the paper 
 ## Other papers in the series
 
 - **The Second Loop: Durable Correction of Memorized Errors in Frozen Language Models** · [doi:10.5281/zenodo.21845022](https://doi.org/10.5281/zenodo.21845022) · [GitHub](https://github.com/SergheiBrinza/the-second-loop)
-- **Which parts of the human evolutionary heritage already work in AI, and which does AI not need? A map of 173 traits** · [doi:10.5281/zenodo.25134884](https://doi.org/10.5281/zenodo.25134884) · [GitHub](https://github.com/SergheiBrinza/ai-evolution)
+- **Which parts of the human evolutionary heritage already work in AI, and which does AI not need? A map of 173 traits** · [doi:10.5281/zenodo.25134883](https://doi.org/10.5281/zenodo.25134883) · [GitHub](https://github.com/SergheiBrinza/ai-evolution)
 - **Deception as a Shortcut: An Economy Hypothesis Assessed against Evidence from Animals, Humans and Artificial Agents** · [doi:10.5281/zenodo.25430777](https://doi.org/10.5281/zenodo.25430777) · [GitHub](https://github.com/SergheiBrinza/deception-as-a-shortcut)
 
 ## Citation
